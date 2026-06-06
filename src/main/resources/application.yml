@@ -1,0 +1,12 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: ai-dev-agent
+
+ollama:
+  base-url: http://localhost:11434
+  #model: qwen2.5-coder:7b
+  model: qwen2.5-coder:1.5b
+  temperature: 0.2
